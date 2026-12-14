@@ -1,0 +1,690 @@
+{
+ "code": "baseline",
+ "scenarios": {
+  "plain_form": {
+   "iterations": 10,
+   "sent_by": {
+    "the form": 10
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    }
+   ]
+  },
+  "worker_sending_continuously": {
+   "iterations": 20,
+   "sent_by": {
+    "something else": 20
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 123
+    },
+    {
+     "iteration": 2,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 119
+    },
+    {
+     "iteration": 3,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 125
+    },
+    {
+     "iteration": 4,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 126
+    },
+    {
+     "iteration": 5,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 127
+    },
+    {
+     "iteration": 6,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 129
+    },
+    {
+     "iteration": 7,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 123
+    },
+    {
+     "iteration": 8,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 125
+    },
+    {
+     "iteration": 9,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 127
+    },
+    {
+     "iteration": 10,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 128
+    },
+    {
+     "iteration": 11,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 126
+    },
+    {
+     "iteration": 12,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 129
+    },
+    {
+     "iteration": 13,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 137
+    },
+    {
+     "iteration": 14,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 126
+    },
+    {
+     "iteration": 15,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 128
+    },
+    {
+     "iteration": 16,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 127
+    },
+    {
+     "iteration": 17,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 129
+    },
+    {
+     "iteration": 18,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 124
+    },
+    {
+     "iteration": 19,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 123
+    },
+    {
+     "iteration": 20,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 127
+    }
+   ]
+  },
+  "worker_started_by_click": {
+   "iterations": 20,
+   "sent_by": {
+    "something else": 20
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 11,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 12,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 13,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 14,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 15,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 16,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 17,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 18,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 19,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 20,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    }
+   ]
+  },
+  "page_timer_sending": {
+   "iterations": 20,
+   "sent_by": {
+    "something else": 20
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 125
+    },
+    {
+     "iteration": 2,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 3,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 4,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 5,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 123
+    },
+    {
+     "iteration": 6,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 7,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 8,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 9,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 10,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 11,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 125
+    },
+    {
+     "iteration": 12,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 13,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 14,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 121
+    },
+    {
+     "iteration": 15,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 16,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 126
+    },
+    {
+     "iteration": 17,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 18,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 19,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 131
+    },
+    {
+     "iteration": 20,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 130
+    }
+   ]
+  },
+  "submission_canceled_then_fetch": {
+   "iterations": 10,
+   "sent_by": {
+    "something else": 10
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "posts_received": 1,
+     "sent_by": "something else",
+     "send_attempts_refused": 0
+    }
+   ]
+  }
+ }
+}

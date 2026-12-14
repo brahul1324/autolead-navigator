@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}{{ s.dealer }}{% endblock %} (Simulated)</title>
+  <style>
+    body { font-family: sans-serif; margin: 2rem; max-width: 60rem; }
+    nav a, nav button { margin-right: 1rem; }
+    .dropdown { display: inline-block; }
+    .dropdown ul { border: 1px solid #999; padding: .5rem 1.5rem; }
+    .card { border: 1px solid #999; padding: 1rem; margin: .5rem 0; }
+    label { display: block; margin-top: .5rem; }
+    .errors { color: #a00; }
+    .captcha-box { border: 2px dashed #a00; padding: 1rem; margin: 1rem 0; }
+    td, th { border: 1px solid #999; padding: .5rem; }
+  </style>
+</head>
+<body>
+  <p><strong>SIMULATED SITE. Fictional dealership, for local testing only.</strong></p>
+  {% block header %}
+  <header>
+    <h1>{{ s.dealer }}</h1>
+    <nav>
+      <a href="{{ url_for('home', scenario_id=s.id) }}">Home</a>
+      {% if s.nav_style == "plain" %}
+        <a href="{{ url_for('inventory', scenario_id=s.id, inventory_slug=s.inventory_slug) }}">{{ s.nav_label }}</a>
+      {% elif s.nav_style == "dropdown" %}
+        <div class="dropdown">
+          <button type="button" aria-expanded="false" aria-controls="shop-menu"
+                  onclick="const m = document.getElementById('shop-menu'); m.hidden = !m.hidden; this.setAttribute('aria-expanded', String(!m.hidden));">Shop</button>
+          <ul id="shop-menu" hidden>
+            <li><a href="{{ url_for('inventory', scenario_id=s.id, inventory_slug=s.inventory_slug) }}">{{ s.nav_label }}</a></li>
+            <li><a href="{{ url_for('used', scenario_id=s.id) }}">Pre-Owned</a></li>
+          </ul>
+        </div>
+      {% endif %}
+      <a href="{{ url_for('used', scenario_id=s.id) }}">Used Vehicles</a>
+      <a href="{{ url_for('service', scenario_id=s.id) }}">Service</a>
+    </nav>
+  </header>
+  {% endblock %}
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

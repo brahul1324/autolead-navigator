@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}New Vehicles | {{ s.dealer }}{% endblock %}
+{% block content %}
+  <h2>New Vehicles</h2>
+
+  {% macro detail_url(v) %}{{ url_for('vehicle_page', scenario_id=s.id, detail_slug=s.detail_slug, vehicle_id=v.id) }}{% endmacro %}
+
+  {% if not vehicles %}
+    <p>No new vehicles are currently available.</p>
+
+  {% elif s.layout == "js" %}
+    <div id="results"><p id="loading">Loading vehicles...</p></div>
+    <script>
+      setTimeout(async () => {
+        const response = await fetch({{ url_for('vehicles_api', scenario_id=s.id) | tojson }});
+        const box = document.getElementById("results");
+        box.replaceChildren();
+        for (const v of await response.json()) {
+          const card = document.createElement("article");
+          card.className = "card";
+          const link = document.createElement("a");
+          link.href = v.url;
+          link.textContent = v.name;
+          const price = document.createElement("p");
+          price.textContent = "New - " + v.price;
+          card.append(link, price);
+          box.append(card);
+        }
+      }, 800);
+    </script>
+
+  {% elif s.layout == "table" %}
+    <table>
+      <tr><th>Vehicle</th><th>Condition</th><th>Price</th><th></th></tr>
+      {% for v in vehicles %}
+        <tr><td>{{ v.name }}</td><td>New</td><td>{{ v.price }}</td>
+            <td><a href="{{ detail_url(v) }}">Details</a></td></tr>
+      {% endfor %}
+    </table>
+
+  {% elif s.layout == "list" %}
+    <ul>
+      {% for v in vehicles %}
+        <li><h3>{{ v.name }}</h3><span>Brand new, {{ v.price }}</span>
+            <a href="{{ detail_url(v) }}">View Details</a></li>
+      {% endfor %}
+    </ul>
+
+  {% else %}
+    {% for v in vehicles %}
+      <article class="card">
+        <h3><a href="{{ detail_url(v) }}">{{ v.name }}</a></h3>
+        <p>New - {{ v.price }}</p>
+      </article>
+    {% endfor %}
+  {% endif %}
+{% endblock %}

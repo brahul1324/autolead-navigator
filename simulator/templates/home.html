@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <p>Welcome to {{ s.dealer }}.</p>
+
+  <form method="post" action="{{ url_for('newsletter', scenario_id=s.id) }}">
+    <h2>Newsletter</h2>
+    <label>Email for news <input type="email" name="newsletter_email" required></label>
+    <button type="submit">Subscribe</button>
+  </form>
+{% endblock %}

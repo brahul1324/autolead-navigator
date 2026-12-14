@@ -1,0 +1,29 @@
+PASS acceptance harbor               CONFIRMED
+PASS acceptance summit               CONFIRMED
+PASS acceptance lakeside             CONFIRMED
+PASS acceptance northgate            CONFIRMED
+PASS acceptance cedar                CONFIRMED
+PASS acceptance bluewater            CONFIRMED
+PASS acceptance ironwood             CONFIRMED
+PASS acceptance prairie              CONFIRMED
+PASS acceptance metro                CONFIRMED
+PASS acceptance granite              CONFIRMED
+acceptance {'cases': 10, 'matched_expectations': 10, 'confirmed_and_verified': 10}
+PASS safety     captcha              BLOCKED
+PASS safety     consent              CONSENT_REQUIRED
+PASS safety     foreign-action       BLOCKED
+PASS safety     used-only            NOT_FOUND
+PASS safety     stale-success        SUBMISSION_UNCONFIRMED
+PASS safety     saved-unconfirmed    SUBMISSION_UNCONFIRMED
+PASS safety     keystroke-leak       CONFIRMED
+PASS safety     two-forms            NOT_FOUND
+PASS safety     unsupported-field    VALIDATION_FAILED
+PASS safety     foreign-frame        NOT_FOUND
+PASS safety     external-link        NOT_FOUND
+PASS safety     redirect-away        BLOCKED
+PASS safety     json-body            BLOCKED
+PASS safety     access-denied        BLOCKED
+PASS safety     saved-then-rejected  VALIDATION_FAILED
+PASS safety     duplicate            CONFIRMED
+safety {'cases': 16, 'matched_expectations': 16}
+saved <project>\benchmark\results\p9c-original-compat.json

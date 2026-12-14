@@ -1,0 +1,93 @@
+
+== S-03 port zero
+  http://127.0.0.1:0/ -> Origin(scheme='http', host='127.0.0.1', port=80)
+  http://127.0.0.1:80/ -> Origin(scheme='http', host='127.0.0.1', port=80)
+Error occurred in event listener
+Traceback (most recent call last):
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\event_emitter.py", line 111, in on_done
+    self._handle_listener_error(type, e)
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\event_emitter.py", line 120, in _handle_listener_error
+    raise error
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\browser_context.py", line 406, in _on_route
+    handled = await route_handler.handle(route)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1273, in handle
+    return await self._saved_zone.run_async(lambda: self._handle_impl(route))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1294, in _handle_impl
+    raise e
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1279, in _handle_impl
+    return await self._handle_internal(route)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1330, in _handle_internal
+    result = await run_in_greenlet(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 82, in body
+    future.set_result(func())
+                      ^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1331, in <lambda>
+    RouteGreenlet, lambda: handler(route, route.request)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 141, in wrapper_func
+    return handler(
+           ^^^^^^^^
+  File "<project>\autolead\browser.py", line 179, in handle
+    url = urljoin(url, location)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 555, in urljoin
+    urlparse(url, bscheme, allow_fragments)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 395, in urlparse
+    splitresult = urlsplit(url, scheme, allow_fragments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 497, in urlsplit
+    raise ValueError("Invalid IPv6 URL")
+ValueError: Invalid IPv6 URL
+ malformed redirect while browsing: outcome=ERROR reason=unexpected: ValueError took=5.58s
+Error occurred in event listener
+Traceback (most recent call last):
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\event_emitter.py", line 111, in on_done
+    self._handle_listener_error(type, e)
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\event_emitter.py", line 120, in _handle_listener_error
+    raise error
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\browser_context.py", line 406, in _on_route
+    handled = await route_handler.handle(route)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1273, in handle
+    return await self._saved_zone.run_async(lambda: self._handle_impl(route))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1294, in _handle_impl
+    raise e
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1279, in _handle_impl
+    return await self._handle_internal(route)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1330, in _handle_internal
+    result = await run_in_greenlet(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 82, in body
+    future.set_result(func())
+                      ^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\network.py", line 1331, in <lambda>
+    RouteGreenlet, lambda: handler(route, route.request)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 141, in wrapper_func
+    return handler(
+           ^^^^^^^^
+  File "<project>\autolead\submit.py", line 141, in handle
+    self._transmit(route, request, permit)
+  File "<project>\autolead\submit.py", line 165, in _transmit
+    url = urljoin(url, location)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 555, in urljoin
+    urlparse(url, bscheme, allow_fragments)
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 395, in urlparse
+    splitresult = urlsplit(url, scheme, allow_fragments)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\urllib\parse.py", line 497, in urlsplit
+    raise ValueError("Invalid IPv6 URL")
+ValueError: Invalid IPv6 URL

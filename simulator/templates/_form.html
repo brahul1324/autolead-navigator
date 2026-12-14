@@ -1,0 +1,40 @@
+<form class="inquiry" method="post"
+      action="{{ url_for('submit_inquiry', scenario_id=s.id, vehicle_id=vehicle.id) }}">
+  <h3>Ask about the {{ vehicle.name }}</h3>
+
+  {% if errors %}
+    <div class="errors" role="alert">
+      <ul>{% for error in errors %}<li>{{ error }}</li>{% endfor %}</ul>
+    </div>
+  {% endif %}
+
+  {% for f in s.fields %}
+    {% if f.kind == "select" %}
+      <label for="{{ f.name }}">{{ f.label }}</label>
+      <select id="{{ f.name }}" name="{{ f.name }}" required>
+        <option value="">Choose...</option>
+        {% for option in f.options %}
+          <option value="{{ option }}" {% if values.get(f.name) == option %}selected{% endif %}>{{ option }}</option>
+        {% endfor %}
+      </select>
+    {% elif f.kind == "consent" %}
+      <label><input type="checkbox" id="{{ f.name }}" name="{{ f.name }}" value="yes" required> {{ f.label }}</label>
+    {% elif f.kind == "message" %}
+      <label for="{{ f.name }}">{{ f.label }}</label>
+      <textarea id="{{ f.name }}" name="{{ f.name }}" required>{{ values.get(f.name, "") }}</textarea>
+    {% else %}
+      <label for="{{ f.name }}">{{ f.label }}</label>
+      <input id="{{ f.name }}" name="{{ f.name }}" required
+             type="{{ 'email' if f.kind == 'email' else 'tel' if f.kind == 'phone' else 'text' }}"
+             value="{{ values.get(f.name, '') }}">
+    {% endif %}
+  {% endfor %}
+
+  {% if s.submit == "captcha" %}
+    <div class="captcha-box" data-simulated-captcha>
+      <p>CAPTCHA: verify you are human (simulated, cannot be solved)</p>
+    </div>
+  {% endif %}
+
+  <p><button type="submit">Send Inquiry</button></p>
+</form>

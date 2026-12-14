@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Dealership Simulator</title></head>
+<body>
+  <h1>Dealership Simulator</h1>
+  <p>All dealerships below are fictional and run only on this computer.</p>
+  <ul>
+    {% for s in scenarios %}
+      <li>{{ s.number }}. <a href="{{ url_for('home', scenario_id=s.id) }}">{{ s.dealer }}</a>:
+        {{ s.title }} (expected: {{ s.expected }})</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

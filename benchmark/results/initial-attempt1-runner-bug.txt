@@ -1,0 +1,61 @@
+FAIL acceptance harbor               NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance summit               NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance lakeside             NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance northgate            NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance cedar                NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance bluewater            NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance ironwood             NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance prairie              NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance metro                NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+FAIL acceptance granite              NO_REPORT :: outcome NO_REPORT (                [--authorize-submit HOST:PORT] [--report-dir FOLDER]
+                [--screenshots] [--test-session NAME] [--headed] [--verbose]
+                url
+autolead: error: <project>\reports\benchmark\initial\acceptance already has other files in it; choose an empty folder
+); dealership holds 0 inquiries, expected 1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<project>\benchmark\run.py", line 189, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<project>\benchmark\run.py", line 176, in main
+    subprocess.run([sys.executable, "-m", "autolead.dashboard", str(reports)], cwd=ROOT,
+  File "<home>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<project>\\.venv\\Scripts\\python.exe', '-m', 'autolead.dashboard', '<project>\\reports\\benchmark\\initial\\acceptance']' returned non-zero exit status 1.

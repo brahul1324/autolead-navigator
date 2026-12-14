@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Inquiry Received | {{ s.dealer }}{% endblock %}
+{% block header %}{% endblock %}
+{% block content %}
+  <div role="status">
+    <h2>Thank you, your inquiry has been received.</h2>
+    <p>Confirmation number: <strong id="reference">{{ reference }}</strong></p>
+  </div>
+{% endblock %}

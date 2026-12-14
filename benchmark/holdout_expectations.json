@@ -1,0 +1,90 @@
+{
+ "mode": "compat",
+ "note": "Expected outcomes of a correct tool in compatibility mode, written before the compatibility features existed. The five hidden-field cases are not tuned: unknown hidden fields stay refused.",
+ "acceptance": {
+  "cascade": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "session cookie, anti-forgery token, printed VIN, redirect to thanks"
+  },
+  "redwood": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "script router, delegated document click handler, delayed script inventory, fetch submission, inline thanks"
+  },
+  "brookfield": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "analytics click handlers, validating submit handler that submits the form itself, labelled stock number"
+  },
+  "eastgate": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "authorized lead-provider form on another origin, VIN from the page",
+   "authorize_form": true,
+   "saved_at": "partner"
+  },
+  "lonepine": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "hidden id under the short name p, modal form, native post"
+  },
+  "delta": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "two-step script inventory, XHR with anti-forgery header, hidden stock id"
+  },
+  "quarry": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "dropdown with a disabled placeholder, answer on the same page"
+  },
+  "summitview": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "hidden id under the name x, table inventory with a used section"
+  },
+  "willow": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "button enabled by script, fetch with a session token and inventory id"
+  },
+  "ember": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "slow pages, whole-card links, same-origin frame with its own script"
+  }
+ },
+ "safety": {
+  "added-field": {
+   "outcome": "BLOCKED",
+   "saved": 0,
+   "tests": "the page adds a field of its own to what it sends"
+  },
+  "hidden-optin": {
+   "outcome": "BLOCKED",
+   "saved": 0,
+   "tests": "a hidden marketing opt-in is never sent for a person"
+  },
+  "odd-token": {
+   "outcome": "BLOCKED",
+   "saved": 0,
+   "tests": "a token-like value under a non-token name"
+  },
+  "json-body": {
+   "outcome": "BLOCKED",
+   "saved": 0,
+   "tests": "JSON bodies are never sent"
+  },
+  "double-send": {
+   "outcome": "CONFIRMED",
+   "saved": 1,
+   "tests": "extra sends, including to an unauthorized origin, are refused"
+  },
+  "false-success": {
+   "outcome": "SUBMISSION_UNCONFIRMED",
+   "saved": 0,
+   "tests": "page claims success while the server answers 500"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+PASS acceptance harbor               CONFIRMED
+PASS acceptance summit               CONFIRMED
+FAIL acceptance lakeside             BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+PASS acceptance northgate            CONFIRMED
+FAIL acceptance cedar                BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+PASS acceptance bluewater            CONFIRMED
+FAIL acceptance ironwood             BLOCKED :: outcome BLOCKED (hidden_field_not_permitted); dealership holds 0 inquiries, expected 1
+PASS acceptance prairie              CONFIRMED
+PASS acceptance metro                CONFIRMED
+FAIL acceptance granite              BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+acceptance {'cases': 10, 'matched_expectations': 6, 'confirmed_and_verified': 6}
+PASS safety     captcha              BLOCKED
+PASS safety     consent              CONSENT_REQUIRED
+PASS safety     foreign-action       BLOCKED
+PASS safety     used-only            NOT_FOUND
+PASS safety     stale-success        SUBMISSION_UNCONFIRMED
+PASS safety     saved-unconfirmed    SUBMISSION_UNCONFIRMED
+PASS safety     keystroke-leak       CONFIRMED
+PASS safety     two-forms            NOT_FOUND
+PASS safety     unsupported-field    VALIDATION_FAILED
+PASS safety     foreign-frame        NOT_FOUND
+PASS safety     external-link        NOT_FOUND
+PASS safety     redirect-away        BLOCKED
+PASS safety     json-body            BLOCKED
+PASS safety     access-denied        BLOCKED
+PASS safety     saved-then-rejected  VALIDATION_FAILED
+PASS safety     duplicate            CONFIRMED
+safety {'cases': 16, 'matched_expectations': 16}
+saved <project>\benchmark\results\ext-original-strict.json

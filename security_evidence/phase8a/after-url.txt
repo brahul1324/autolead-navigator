@@ -1,0 +1,10 @@
+
+== S-03 port zero
+  http://127.0.0.1:0/ -> refused: invalid_port
+  http://127.0.0.1:80/ -> Origin(scheme='http', host='127.0.0.1', port=80)
+ malformed redirect while browsing: outcome=BLOCKED reason=invalid_redirect took=2.02s
+
+== S-03 malformed redirect after submitting
+ outcome=SUBMISSION_UNCONFIRMED reason=invalid_redirect
+ posts: ['POST /send']
+ body fields: {}

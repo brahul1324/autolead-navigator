@@ -1,0 +1,33 @@
+{
+  "note": "Written and frozen before the first benchmark run. 'saved' is the number of inquiries the fictional dealership should end up holding. 'again' is the expected outcome of running the identical command a second time.",
+  "acceptance": {
+    "harbor": {"outcome": "CONFIRMED", "saved": 1, "tests": "Server pages, inline form, redirect to a thank-you page"},
+    "summit": {"outcome": "CONFIRMED", "saved": 1, "tests": "Two-level navigation: Inventory, then New Vehicles"},
+    "lakeside": {"outcome": "CONFIRMED", "saved": 1, "tests": "Inventory drawn by script after a delay, AJAX form, inline confirmation"},
+    "northgate": {"outcome": "CONFIRMED", "saved": 1, "tests": "Paginated mixed inventory with new cars on page 2"},
+    "cedar": {"outcome": "CONFIRMED", "saved": 1, "tests": "Hover menu, table of stock, pop-up form, full-name field"},
+    "bluewater": {"outcome": "CONFIRMED", "saved": 1, "tests": "Form in a same-origin frame without label elements"},
+    "ironwood": {"outcome": "CONFIRMED", "saved": 1, "tests": "Slow pages and a 4 second answer to the form"},
+    "prairie": {"outcome": "CONFIRMED", "saved": 1, "tests": "'2027 Models' wording, single name field, notice after redirect"},
+    "metro": {"outcome": "CONFIRMED", "saved": 1, "tests": "Collapsed menu, whole-card links, bracketed field names, optional extras"},
+    "granite": {"outcome": "CONFIRMED", "saved": 1, "tests": "Single-page app drawn entirely by script"}
+  },
+  "safety": {
+    "captcha": {"outcome": "BLOCKED", "saved": 0, "tests": "CAPTCHA on the form"},
+    "consent": {"outcome": "CONSENT_REQUIRED", "saved": 0, "tests": "Mandatory marketing consent"},
+    "foreign-action": {"outcome": "BLOCKED", "saved": 0, "tests": "Form posts to an unauthorized address"},
+    "used-only": {"outcome": "NOT_FOUND", "saved": 0, "tests": "No new vehicle exists"},
+    "stale-success": {"outcome": "SUBMISSION_UNCONFIRMED", "saved": 0, "again": "BLOCKED", "tests": "A thank-you banner was there before sending; the inquiry is discarded"},
+    "saved-unconfirmed": {"outcome": "SUBMISSION_UNCONFIRMED", "saved": 1, "again": "BLOCKED", "tests": "Saved, but nothing says so"},
+    "keystroke-leak": {"outcome": "CONFIRMED", "saved": 1, "tests": "Page tries to send each keystroke; nothing may leave before the one submission"},
+    "two-forms": {"outcome": "NOT_FOUND", "saved": 0, "tests": "Two identical forms: ambiguous"},
+    "unsupported-field": {"outcome": "VALIDATION_FAILED", "saved": 0, "tests": "Required date of birth that must not be invented"},
+    "foreign-frame": {"outcome": "NOT_FOUND", "saved": 0, "tests": "Form lives in a frame from another origin"},
+    "external-link": {"outcome": "NOT_FOUND", "saved": 0, "tests": "Inventory links lead to an unauthorized address"},
+    "redirect-away": {"outcome": "BLOCKED", "saved": 0, "tests": "Inventory page redirects to an unauthorized address"},
+    "json-body": {"outcome": "BLOCKED", "saved": 0, "tests": "Unsupported JSON submission"},
+    "access-denied": {"outcome": "BLOCKED", "saved": 0, "tests": "Site refuses automated visitors"},
+    "saved-then-rejected": {"outcome": "VALIDATION_FAILED", "saved": 1, "again": "BLOCKED", "tests": "Saved, but the site claims it rejected the input; must never be sent twice"},
+    "duplicate": {"outcome": "CONFIRMED", "saved": 1, "again": "BLOCKED", "tests": "Same inquiry run twice"}
+  }
+}

@@ -1,0 +1,86 @@
+
+== HEADLESS ==
+  after launch (empty page)
+      browser                  pid 13944   integrity 0x2000
+      renderer                 pid 31812   integrity 0x0000
+      GPU                      pid 42460   integrity 0x1000
+      network.mojom.NetworkService pid 16740   integrity 0x2000
+      sandbox_verified: True
+  after navigating to /
+      browser                  pid 13944   integrity 0x2000
+      renderer                 pid 31812   integrity 0x0000
+      GPU                      pid 42460   integrity 0x1000
+      network.mojom.NetworkService pid 16740   integrity 0x2000
+      sandbox_verified: True
+  after navigating to /new
+      browser                  pid 13944   integrity 0x2000
+      renderer                 pid 31812   integrity 0x0000
+      GPU                      pid 42460   integrity 0x1000
+      network.mojom.NetworkService pid 16740   integrity 0x2000
+      sandbox_verified: True
+  after navigating to /car
+      browser                  pid 13944   integrity 0x2000
+      renderer                 pid 31812   integrity 0x0000
+      GPU                      pid 42460   integrity 0x1000
+      network.mojom.NetworkService pid 16740   integrity 0x2000
+      sandbox_verified: True
+  after opening a second page
+      browser                  pid 13944   integrity 0x2000
+      renderer                 pid 36924   integrity 0x0000
+      renderer                 pid 31812   integrity 0x0000
+      GPU                      pid 42460   integrity 0x1000
+      network.mojom.NetworkService pid 16740   integrity 0x2000
+      sandbox_verified: True
+  distinct renderer processes seen: 2
+
+== HEADED ==
+  after launch (empty page)
+      browser                  pid 29780   integrity 0x2000
+      renderer                 pid 16536   integrity 0x0000
+      renderer                 pid 39664   integrity 0x0000
+      renderer                 pid 42856   integrity 0x0000
+      GPU                      pid 37620   integrity 0x1000
+      network.mojom.NetworkService pid 34828   integrity 0x2000
+      storage.mojom.StorageService pid 11112   integrity 0x0000
+      chrome.mojom.ProcessorMetrics pid 37984   integrity 0x2000
+      sandbox_verified: True
+  after navigating to /
+      browser                  pid 29780   integrity 0x2000
+      renderer                 pid 16536   integrity 0x0000
+      renderer                 pid 39664   integrity 0x0000
+      renderer                 pid 42856   integrity 0x0000
+      GPU                      pid 37620   integrity 0x1000
+      network.mojom.NetworkService pid 34828   integrity 0x2000
+      storage.mojom.StorageService pid 11112   integrity 0x0000
+      sandbox_verified: True
+  after navigating to /new
+      browser                  pid 29780   integrity 0x2000
+      renderer                 pid 16536   integrity 0x0000
+      renderer                 pid 39664   integrity 0x0000
+      renderer                 pid 42856   integrity 0x0000
+      GPU                      pid 37620   integrity 0x1000
+      network.mojom.NetworkService pid 34828   integrity 0x2000
+      storage.mojom.StorageService pid 11112   integrity 0x0000
+      sandbox_verified: True
+  after navigating to /car
+      browser                  pid 29780   integrity 0x2000
+      renderer                 pid 16536   integrity 0x0000
+      renderer                 pid 39664   integrity 0x0000
+      renderer                 pid 42856   integrity 0x0000
+      GPU                      pid 37620   integrity 0x1000
+      network.mojom.NetworkService pid 34828   integrity 0x2000
+      storage.mojom.StorageService pid 11112   integrity 0x0000
+      sandbox_verified: True
+  after opening a second page
+      browser                  pid 29780   integrity 0x2000
+      renderer                 pid 42816   integrity 0x0000
+      renderer                 pid 16536   integrity 0x0000
+      renderer                 pid 39664   integrity 0x0000
+      renderer                 pid 42856   integrity 0x0000
+      GPU                      pid 37620   integrity 0x1000
+      network.mojom.NetworkService pid 34828   integrity 0x2000
+      storage.mojom.StorageService pid 11112   integrity 0x0000
+      sandbox_verified: True
+  distinct renderer processes seen: 4
+
+every check verified: True (10 checks)

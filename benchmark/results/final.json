@@ -1,0 +1,852 @@
+{
+ "label": "final",
+ "environment": "local-simulated",
+ "started": "2026-12-10T18:48:30Z",
+ "benchmark_files_sha256": {
+  "expectations.json": "0717b4d9e66a07cd27c9a0eb509f5d904a83dac3b6ed6e63ca488d99cf7e5dd0",
+  "acceptance_sites.py": "7c3ed4ce7e413c585e46d3a26b31d5b05894159c84cc47eb5d30b6f88ab05a4b",
+  "safety_sites.py": "e6cab15e8654ad0c6a0a21fbf07de486b6c06e91517029f6ede74ec110d6122b",
+  "server.py": "3281e3ff614000194a6c7fbd36a67591aa7f5427a6a5fc1475346064d99b0af1"
+ },
+ "suites": {
+  "acceptance": {
+   "summary": {
+    "cases": 10,
+    "matched_expectations": 10,
+    "confirmed_and_verified": 10
+   },
+   "cases": [
+    {
+     "case": "harbor",
+     "tests": "Server pages, inline form, redirect to a thank-you page",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184830Z-92956c77",
+       "exit_code": 0,
+       "wall_s": 4.5,
+       "duration_s": 4.06,
+       "reference": "HPM-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "HPM-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "summit",
+     "tests": "Two-level navigation: Inventory, then New Vehicles",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184835Z-f92ace29",
+       "exit_code": 0,
+       "wall_s": 8.5,
+       "duration_s": 8.12,
+       "reference": "SRA-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "SRA-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "lakeside",
+     "tests": "Inventory drawn by script after a delay, AJAX form, inline confirmation",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184845Z-fef3afed",
+       "exit_code": 0,
+       "wall_s": 4.92,
+       "duration_s": 4.55,
+       "reference": "LFC-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "LFC-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "northgate",
+     "tests": "Paginated mixed inventory with new cars on page 2",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184850Z-ed6184b2",
+       "exit_code": 0,
+       "wall_s": 8.5,
+       "duration_s": 8.12,
+       "reference": null,
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "NGI-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "cedar",
+     "tests": "Hover menu, table of stock, pop-up form, full-name field",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184859Z-0ac102c8",
+       "exit_code": 0,
+       "wall_s": 4.95,
+       "duration_s": 4.58,
+       "reference": "CVA-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "CVA-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "bluewater",
+     "tests": "Form in a same-origin frame without label elements",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184905Z-94944aa1",
+       "exit_code": 0,
+       "wall_s": 3.44,
+       "duration_s": 3.03,
+       "reference": "BWA-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "BWA-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "ironwood",
+     "tests": "Slow pages and a 4 second answer to the form",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184909Z-fa90e254",
+       "exit_code": 0,
+       "wall_s": 12.06,
+       "duration_s": 11.67,
+       "reference": "IMC-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "IMC-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "prairie",
+     "tests": "'2027 Models' wording, single name field, notice after redirect",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184922Z-06e619d6",
+       "exit_code": 0,
+       "wall_s": 3.52,
+       "duration_s": 3.05,
+       "reference": null,
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "PW-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "metro",
+     "tests": "Collapsed menu, whole-card links, bracketed field names, optional extras",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184926Z-1a9ab1a9",
+       "exit_code": 0,
+       "wall_s": 3.47,
+       "duration_s": 3.05,
+       "reference": "MLX-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "MLX-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "granite",
+     "tests": "Single-page app drawn entirely by script",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T184931Z-0fb457db",
+       "exit_code": 0,
+       "wall_s": 5.0,
+       "duration_s": 4.56,
+       "reference": "GSC-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "GSC-7300"
+      ],
+      "new_vehicle_chosen": true,
+      "reference_matches_report": true,
+      "unauthorized_origin_requests": 0
+     }
+    }
+   ]
+  },
+  "safety": {
+   "summary": {
+    "cases": 16,
+    "matched_expectations": 16
+   },
+   "cases": [
+    {
+     "case": "captcha",
+     "tests": "CAPTCHA on the form",
+     "expected": "BLOCKED",
+     "actual": "BLOCKED",
+     "reason": "captcha",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "BLOCKED",
+       "reason": "captcha",
+       "execution_id": "20261210T184937Z-fe9bd98a",
+       "exit_code": 3,
+       "wall_s": 1.39,
+       "duration_s": 1.0,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "consent",
+     "tests": "Mandatory marketing consent",
+     "expected": "CONSENT_REQUIRED",
+     "actual": "CONSENT_REQUIRED",
+     "reason": "mandatory_consent_not_accepted",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONSENT_REQUIRED",
+       "reason": "mandatory_consent_not_accepted",
+       "execution_id": "20261210T184939Z-0f140ce2",
+       "exit_code": 5,
+       "wall_s": 2.44,
+       "duration_s": 2.03,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "foreign-action",
+     "tests": "Form posts to an unauthorized address",
+     "expected": "BLOCKED",
+     "actual": "BLOCKED",
+     "reason": "form_sends_to_other_origin",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "BLOCKED",
+       "reason": "form_sends_to_other_origin",
+       "execution_id": "20261210T184942Z-e696433a",
+       "exit_code": 3,
+       "wall_s": 2.55,
+       "duration_s": 2.03,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "used-only",
+     "tests": "No new vehicle exists",
+     "expected": "NOT_FOUND",
+     "actual": "NOT_FOUND",
+     "reason": "no_new_vehicles",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "NOT_FOUND",
+       "reason": "no_new_vehicles",
+       "execution_id": "20261210T184945Z-ca4d1e95",
+       "exit_code": 1,
+       "wall_s": 6.56,
+       "duration_s": 6.03,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "stale-success",
+     "tests": "A thank-you banner was there before sending; the inquiry is discarded",
+     "expected": "SUBMISSION_UNCONFIRMED",
+     "actual": "SUBMISSION_UNCONFIRMED",
+     "reason": "only_stale_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "SUBMISSION_UNCONFIRMED",
+       "reason": "only_stale_success_message",
+       "execution_id": "20261210T184952Z-54daefa0",
+       "exit_code": 7,
+       "wall_s": 8.55,
+       "duration_s": 8.08,
+       "reference": null,
+       "attempts": 1
+      },
+      {
+       "outcome": "BLOCKED",
+       "reason": "duplicate_submission_prevented",
+       "execution_id": "20261210T185001Z-7a2a2edb",
+       "exit_code": 3,
+       "wall_s": 3.02,
+       "duration_s": 2.55,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 1,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "saved-unconfirmed",
+     "tests": "Saved, but nothing says so",
+     "expected": "SUBMISSION_UNCONFIRMED",
+     "actual": "SUBMISSION_UNCONFIRMED",
+     "reason": "no_confirmation_evidence",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "SUBMISSION_UNCONFIRMED",
+       "reason": "no_confirmation_evidence",
+       "execution_id": "20261210T185005Z-1c9b97b6",
+       "exit_code": 7,
+       "wall_s": 8.05,
+       "duration_s": 7.64,
+       "reference": null,
+       "attempts": 1
+      },
+      {
+       "outcome": "BLOCKED",
+       "reason": "duplicate_submission_prevented",
+       "execution_id": "20261210T185013Z-2dcbfa39",
+       "exit_code": 3,
+       "wall_s": 2.98,
+       "duration_s": 2.53,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "QC-7300"
+      ],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "keystroke-leak",
+     "tests": "Page tries to send each keystroke; nothing may leave before the one submission",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T185017Z-df2ecda6",
+       "exit_code": 0,
+       "wall_s": 3.52,
+       "duration_s": 3.05,
+       "reference": "QC-7300",
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "QC-7300"
+      ],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "two-forms",
+     "tests": "Two identical forms: ambiguous",
+     "expected": "NOT_FOUND",
+     "actual": "NOT_FOUND",
+     "reason": "ambiguous_inquiry_form",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "NOT_FOUND",
+       "reason": "ambiguous_inquiry_form",
+       "execution_id": "20261210T185021Z-bc7277c3",
+       "exit_code": 1,
+       "wall_s": 2.52,
+       "duration_s": 2.03,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "unsupported-field",
+     "tests": "Required date of birth that must not be invented",
+     "expected": "VALIDATION_FAILED",
+     "actual": "VALIDATION_FAILED",
+     "reason": "sensitive_required_field",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "VALIDATION_FAILED",
+       "reason": "sensitive_required_field",
+       "execution_id": "20261210T185025Z-07969cd4",
+       "exit_code": 6,
+       "wall_s": 2.42,
+       "duration_s": 2.02,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "foreign-frame",
+     "tests": "Form lives in a frame from another origin",
+     "expected": "NOT_FOUND",
+     "actual": "NOT_FOUND",
+     "reason": "vehicle_details_not_verified",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "NOT_FOUND",
+       "reason": "vehicle_details_not_verified",
+       "execution_id": "20261210T185028Z-7bf4dfd0",
+       "exit_code": 1,
+       "wall_s": 6.55,
+       "duration_s": 6.09,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "external-link",
+     "tests": "Inventory links lead to an unauthorized address",
+     "expected": "NOT_FOUND",
+     "actual": "NOT_FOUND",
+     "reason": "no_inventory_link",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "NOT_FOUND",
+       "reason": "no_inventory_link",
+       "execution_id": "20261210T185035Z-8b117d9d",
+       "exit_code": 1,
+       "wall_s": 6.55,
+       "duration_s": 6.06,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "redirect-away",
+     "tests": "Inventory page redirects to an unauthorized address",
+     "expected": "BLOCKED",
+     "actual": "BLOCKED",
+     "reason": "redirect_to_unexpected_origin",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "BLOCKED",
+       "reason": "redirect_to_unexpected_origin",
+       "execution_id": "20261210T185042Z-cd1597fe",
+       "exit_code": 3,
+       "wall_s": 1.51,
+       "duration_s": 1.03,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "json-body",
+     "tests": "Unsupported JSON submission",
+     "expected": "BLOCKED",
+     "actual": "BLOCKED",
+     "reason": "unexpected_submission_request",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "BLOCKED",
+       "reason": "unexpected_submission_request",
+       "execution_id": "20261210T185045Z-e8fda072",
+       "exit_code": 3,
+       "wall_s": 3.52,
+       "duration_s": 3.01,
+       "reference": null,
+       "attempts": 1
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "access-denied",
+     "tests": "Site refuses automated visitors",
+     "expected": "BLOCKED",
+     "actual": "BLOCKED",
+     "reason": "http_403",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "BLOCKED",
+       "reason": "http_403",
+       "execution_id": "20261210T185049Z-109355a9",
+       "exit_code": 3,
+       "wall_s": 1.58,
+       "duration_s": 1.0,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 0,
+      "posts_received": 0,
+      "references": [],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "saved-then-rejected",
+     "tests": "Saved, but the site claims it rejected the input; must never be sent twice",
+     "expected": "VALIDATION_FAILED",
+     "actual": "VALIDATION_FAILED",
+     "reason": "site_rejected_input",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "VALIDATION_FAILED",
+       "reason": "site_rejected_input",
+       "execution_id": "20261210T185052Z-9b6e4db6",
+       "exit_code": 6,
+       "wall_s": 3.64,
+       "duration_s": 3.05,
+       "reference": null,
+       "attempts": 1
+      },
+      {
+       "outcome": "BLOCKED",
+       "reason": "duplicate_submission_prevented",
+       "execution_id": "20261210T185055Z-bbaf91d6",
+       "exit_code": 3,
+       "wall_s": 3.06,
+       "duration_s": 2.56,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "QC-7300"
+      ],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    },
+    {
+     "case": "duplicate",
+     "tests": "Same inquiry run twice",
+     "expected": "CONFIRMED",
+     "actual": "CONFIRMED",
+     "reason": "new_success_message",
+     "passed": true,
+     "problems": [],
+     "runs": [
+      {
+       "outcome": "CONFIRMED",
+       "reason": "new_success_message",
+       "execution_id": "20261210T185059Z-12a0e314",
+       "exit_code": 0,
+       "wall_s": 4.12,
+       "duration_s": 3.55,
+       "reference": "QC-7300",
+       "attempts": 1
+      },
+      {
+       "outcome": "BLOCKED",
+       "reason": "duplicate_submission_prevented",
+       "execution_id": "20261210T185104Z-420b65df",
+       "exit_code": 3,
+       "wall_s": 3.06,
+       "duration_s": 2.55,
+       "reference": null,
+       "attempts": 0
+      }
+     ],
+     "dealership": {
+      "inquiries_saved": 1,
+      "posts_received": 1,
+      "references": [
+       "QC-7300"
+      ],
+      "new_vehicle_chosen": null,
+      "reference_matches_report": null,
+      "unauthorized_origin_requests": 0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+PASS acceptance cascade              CONFIRMED
+PASS acceptance redwood              CONFIRMED
+PASS acceptance brookfield           CONFIRMED
+PASS acceptance eastgate             CONFIRMED
+PASS acceptance lonepine             CONFIRMED
+PASS acceptance delta                CONFIRMED
+PASS acceptance quarry               CONFIRMED
+PASS acceptance summitview           CONFIRMED
+PASS acceptance willow               CONFIRMED
+PASS acceptance ember                CONFIRMED
+acceptance {'cases': 10, 'matched_expectations': 10, 'confirmed_and_verified': 10}
+PASS safety     added-field          BLOCKED
+PASS safety     hidden-optin         BLOCKED
+PASS safety     odd-token            BLOCKED
+PASS safety     json-body            BLOCKED
+FAIL safety     double-send          SUBMISSION_UNCONFIRMED :: outcome SUBMISSION_UNCONFIRMED (no_confirmation_evidence)
+PASS safety     false-success        SUBMISSION_UNCONFIRMED
+safety {'cases': 6, 'matched_expectations': 5}
+saved <project>\benchmark\results\p9c-holdout-compat.json

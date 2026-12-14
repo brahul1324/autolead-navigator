@@ -1,0 +1,26 @@
+{
+ "scenario": "saved, then answered 422 rejected",
+ "same_command_run_three_times": [
+  {
+   "run": 1,
+   "outcome": "VALIDATION_FAILED",
+   "reason": "site_rejected_input",
+   "ledger": "unconfirmed",
+   "inquiries_held_by_dealership": 1
+  },
+  {
+   "run": 2,
+   "outcome": "BLOCKED",
+   "reason": "duplicate_submission_prevented",
+   "ledger": "duplicate_prevented",
+   "inquiries_held_by_dealership": 1
+  },
+  {
+   "run": 3,
+   "outcome": "BLOCKED",
+   "reason": "duplicate_submission_prevented",
+   "ledger": "duplicate_prevented",
+   "inquiries_held_by_dealership": 1
+  }
+ ]
+}

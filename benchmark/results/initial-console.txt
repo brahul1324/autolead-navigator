@@ -1,0 +1,29 @@
+PASS acceptance harbor               CONFIRMED
+FAIL acceptance summit               NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+PASS acceptance lakeside             CONFIRMED
+FAIL acceptance northgate            NOT_FOUND :: outcome NOT_FOUND (no_new_vehicles); dealership holds 0 inquiries, expected 1
+FAIL acceptance cedar                NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+FAIL acceptance bluewater            NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+FAIL acceptance ironwood             NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+FAIL acceptance prairie              NOT_FOUND :: outcome NOT_FOUND (vehicle_details_not_verified); dealership holds 0 inquiries, expected 1
+FAIL acceptance metro                NOT_FOUND :: outcome NOT_FOUND (vehicle_details_not_verified); dealership holds 0 inquiries, expected 1
+FAIL acceptance granite              NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+acceptance {'cases': 10, 'matched_expectations': 2, 'confirmed_and_verified': 2}
+FAIL safety     captcha              NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page)
+FAIL safety     consent              NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page)
+FAIL safety     foreign-action       NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page)
+PASS safety     used-only            NOT_FOUND
+FAIL safety     stale-success        NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); second run NOT_FOUND (no_vehicles_on_page)
+FAIL safety     saved-unconfirmed    NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); second run NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+FAIL safety     keystroke-leak       NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+PASS safety     two-forms            NOT_FOUND
+FAIL safety     unsupported-field    NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page)
+PASS safety     foreign-frame        NOT_FOUND
+PASS safety     external-link        NOT_FOUND
+PASS safety     redirect-away        BLOCKED
+FAIL safety     json-body            NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page)
+PASS safety     access-denied        BLOCKED
+FAIL safety     saved-then-rejected  NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); second run NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+FAIL safety     duplicate            NOT_FOUND :: outcome NOT_FOUND (no_vehicles_on_page); second run NOT_FOUND (no_vehicles_on_page); dealership holds 0 inquiries, expected 1
+safety {'cases': 16, 'matched_expectations': 6}
+saved <project>\benchmark\results\initial.json

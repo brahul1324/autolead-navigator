@@ -1,0 +1,91 @@
+........................................................................ [  7%]
+........................................................................ [ 14%]
+........................................................................ [ 21%]
+........................................................................ [ 29%]
+........................................................................ [ 36%]
+........................................................................ [ 43%]
+........................................................................ [ 51%]
+........................................................................ [ 58%]
+...............F........................................................ [ 65%]
+........................................................................ [ 73%]
+........................................................................ [ 80%]
+........................................................................ [ 87%]
+....F................................................................... [ 95%]
+................................................                         [100%]
+================================== FAILURES ===================================
+______________________ test_header_rules[change6-False] _______________________
+
+change = {'cookie': 'a=1'}, allowed = False
+
+    @pytest.mark.parametrize(("change", "allowed"), [
+        ({}, True),
+        ({"content-type": "application/x-www-form-urlencoded;charset=UTF-8"}, True),
+        ({"content-type": "application/x-www-form-urlencodedX"}, False),
+        ({"content-type": "text/plain"}, False),
+        ({"origin": "http://127.0.0.1:5001"}, False),
+        ({"referer": f"{ORIGIN}/car?x=1"}, False),
+        ({"cookie": "a=1"}, False),
+        ({"x-requested-with": "XMLHttpRequest"}, False),  # a browser form never sends it
+        ({"x-anything": "1"}, False),
+    ])
+    def test_header_rules(change, allowed):
+>       assert headers_allowed(USUAL | change, ORIGIN, REFERERS) is allowed
+E       AssertionError: assert True is False
+E        +  where True = headers_allowed(({'content-type': 'application/x-www-form-urlencoded', 'origin': 'http://127.0.0.1:5000', 'referer': 'http://127.0.0.1:5000/car'} | {'cookie': 'a=1'}), 'http://127.0.0.1:5000', ('http://127.0.0.1:5000/car', 'http://127.0.0.1:5000/'))
+
+tests\test_autolead_security.py:263: AssertionError
+____________________________ test_scenario[iframe] ____________________________
+
+posts = ['/d/iframe/inquiry/aurelia-solstice']
+live_url = 'http://127.0.0.1:65091'
+leads = [{'reference': 'SIM-AFAEADFF', 'scenario': 'iframe', 'vehicle': 'aurelia-solstice', 'fields': {'name': 'Test Lead', 'e...mple.com', 'telephone': '2025550100', 'comments': 'TEST LEAD - Technical assignment testing only. Please disregard.'}}]
+scenario_id = 'iframe'
+
+    @pytest.mark.parametrize("scenario_id", EXPECTED)
+    def test_scenario(posts, live_url, leads, scenario_id):
+        outcome, reason, post_count, lead_count = EXPECTED[scenario_id]
+        result = submit(f"{live_url}/d/{scenario_id}/")
+    
+        assert (result.outcome, result.reason) == (outcome, reason), result
+        # Simulator-side truth.
+        assert len(posts) == post_count, posts
+        assert len(leads) == lead_count
+        # The tool's account must agree with it.
+        assert result.submission_attempts == post_count
+        assert result.requests_transmitted == post_count
+        assert result.submitted is bool(post_count)
+        assert result.environment == "local-simulated"
+        assert result.real_dealership_submission is False
+    
+        if post_count:
+            assert posts == [f"/d/{scenario_id}/inquiry/{NEW_VEHICLES[0].id}"]
+            assert result.stages[-1] == "submit_clicked"
+        else:
+            assert result.filled_fields == []
+        if outcome == Outcome.CONFIRMED:
+>           assert result.confirmation["reference"] == leads[0]["reference"]
+E           AssertionError: assert None == 'SIM-AFAEADFF'
+
+tests\test_e2e_submission.py:87: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:24] "GET /d/iframe/ HTTP/1.1" 200 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:25] "GET /d/iframe/new-vehicles HTTP/1.1" 200 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:25] "GET /d/iframe/vehicle/aurelia-solstice HTTP/1.1" 200 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:25] "GET /d/iframe/inquiry-frame/aurelia-solstice HTTP/1.1" 200 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:26] "[32mPOST /d/iframe/inquiry/aurelia-solstice HTTP/1.1[0m" 303 -
+INFO     werkzeug:_internal.py:97 127.0.0.1 - - [11/Dec/2026 14:39:26] "GET /d/iframe/confirmation/SIM-AFAEADFF HTTP/1.1" 200 -
+============================== warnings summary ===============================
+tests/test_simulator_browser.py::test_standard_journey_from_homepage[chromium]
+  .venv\Lib\site-packages\_pytest\fixtures.py:1392: PytestRemovedIn10Warning: Session-scoped fixtures defined as instance methods are deprecated.
+  Instance attributes set in the 'base_url' fixture will NOT be visible to test methods,
+  as each test gets a new instance while the fixture runs only once per class.
+  Use a @classmethod decorator below @pytest.fixture and set attributes on cls instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#class-scoped-fixture-as-instance-method
+    fixturefunc = resolve_fixture_function(fixturedef, request)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_autolead_security.py::test_header_rules[change6-False] - As...
+FAILED tests/test_e2e_submission.py::test_scenario[iframe] - AssertionError: ...
+2 failed, 982 passed, 1 warning in 1243.31s (0:20:43)
+pytest exit=1

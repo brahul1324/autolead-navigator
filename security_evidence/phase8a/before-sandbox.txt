@@ -1,0 +1,19 @@
+chromium_sandbox=None headless=True version=159.0.8154.6
+    browser 33952 integrity= 0x2000
+    renderer 34128 integrity= 0x2000
+    GPU 39796 integrity= 0x2000
+    network.mojom.NetworkService 36244 integrity= 0x2000
+33952 no-sandbox=True
+39796 no-sandbox=True
+36244 no-sandbox=True
+34128 no-sandbox=True
+
+chromium_sandbox=True headless=True version=159.0.8154.6
+    browser 11112 integrity= 0x2000
+    renderer 5156 integrity= 0x0
+    GPU 31488 integrity= 0x1000
+    network.mojom.NetworkService 37592 integrity= 0x2000
+11112 no-sandbox=False
+37592 no-sandbox=False
+31488 no-sandbox=False
+5156 no-sandbox=False

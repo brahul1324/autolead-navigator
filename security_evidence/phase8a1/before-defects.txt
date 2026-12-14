@@ -1,0 +1,59 @@
+﻿# TASK 1: payload policy
+
+## 1a token-shaped value accepted because of its name
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('token', 'subscribe-me-to-marketing')]
+
+## 1b any hidden field accepted if its value matches the address (/car)
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('marketing_opt_in', 'car')]
+
+## 1c VISIBLE field accepted because its value matches the address
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('promo', 'car')]
+
+## 1d hidden-field allowlist also opens a VISIBLE field
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('promo', 'SPRING')]
+
+## 1e pre-selected dropdown option sent without any check
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('sms_opt_in', 'yes')]
+
+## 1f named submit button sends unexplained metadata
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: [('optin', 'yes')]
+
+## 1g optional dropdown with a DISABLED placeholder (honest form)
+  outcome: BLOCKED (form_changed_by_page)
+  no POST received
+
+# TASK 2: request attribution
+
+## 2a CANCELED submission, then an unrelated timer request takes the permit
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: []
+  header x-requested-with present (only the script request sets it)
+
+## 2b WORKER request takes the permit after a canceled submission
+  outcome: CONFIRMED (new_success_message)
+  POST received; fields beyond the five typed: []
+  header x-requested-with present (only the script request sets it)
+
+## 2c RACE: worker started on click versus the real native submission (10 runs)
+  run  1: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  2: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  3: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  4: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  5: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  6: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  7: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  8: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run  9: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+  run 10: sent by WORKER; posts=1; SUBMISSION_UNCONFIRMED
+
+# TASK 3: reporting
+  A page that only SAYS thank you: server_receipt='acknowledged_by_site'; no field says the tool never verified storage
+
+# TASK 4: observer
+  7 of 100 body bytes then EOF: observer.posts has 1 entry, body=b'first=T'

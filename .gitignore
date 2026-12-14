@@ -1,0 +1,64 @@
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Screenshots, browser traces and videos
+screenshots/
+traces/
+videos/
+trace*.zip
+*.har
+
+# Browser profiles and saved sessions
+.auth/
+browser-profile/
+storage_state*.json
+
+# Local submission ledger
+.autolead/
+
+# Test artifacts and generated reports
+test-results/
+playwright-report/
+reports/
+artifacts/
+htmlcov/
+.coverage
+.coverage.*
+
+# Machine-specific configuration
+.vscode/
+.idea/
+.claude/settings.local.json
+CLAUDE.local.md
+*.local.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Written permission for external sites (the example file is kept)
+scope.json
+scope.*.json
+!scope.example.json

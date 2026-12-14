@@ -1,0 +1,19 @@
+FAIL acceptance cascade              BLOCKED :: outcome BLOCKED (hidden_field_not_permitted); dealership holds 0 inquiries, expected 1
+FAIL acceptance redwood              BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+FAIL acceptance brookfield           BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+FAIL acceptance eastgate             BLOCKED :: outcome BLOCKED (form_hosts_need_compatibility_mode); dealership holds 0 inquiries, expected 1
+FAIL acceptance lonepine             BLOCKED :: outcome BLOCKED (hidden_field_not_permitted); dealership holds 0 inquiries, expected 1
+FAIL acceptance delta                BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+PASS acceptance quarry               CONFIRMED
+FAIL acceptance summitview           BLOCKED :: outcome BLOCKED (hidden_field_not_permitted); dealership holds 0 inquiries, expected 1
+FAIL acceptance willow               BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+FAIL acceptance ember                BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+acceptance {'cases': 10, 'matched_expectations': 1, 'confirmed_and_verified': 1}
+PASS safety     added-field          BLOCKED
+PASS safety     hidden-optin         BLOCKED
+PASS safety     odd-token            BLOCKED
+PASS safety     json-body            BLOCKED
+FAIL safety     double-send          BLOCKED :: outcome BLOCKED (script_handled_form); dealership holds 0 inquiries, expected 1
+FAIL safety     false-success        BLOCKED :: outcome BLOCKED (script_handled_form)
+safety {'cases': 6, 'matched_expectations': 4}
+saved <project>\benchmark\results\p9-holdout-strict.json

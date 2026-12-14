@@ -1,0 +1,10 @@
+{
+ "frozen_at_utc": "2026-12-11T18:30:27Z",
+ "tool_commit": "bb568bbe13645c625f135010110d560c13133662",
+ "statement": "Frozen before any Phase 9 compatibility code was written and before the tool was ever run against these sites.",
+ "sha256": {
+  "holdout_expectations.json": "cacc5c76ac4bf8d81bffcaaea90702b4336d6ec32479ce5101965e9c154e252e",
+  "holdout_sites.py": "41246d4ddbaca09884c87f998d71b620965b925d9d0d9d82db4bf8c51e03b22e",
+  "holdout_server.py": "80300a2d1a37a372c067495961b09188874dd697a1dae0be8dfe94a26efbc6e7"
+ }
+}

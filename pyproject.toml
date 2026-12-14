@@ -1,0 +1,16 @@
+# Tool settings only. Dependencies are pinned in requirements.txt.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Fictional web pages as text. These files are frozen: see benchmark/freeze.json.
+"benchmark/acceptance_sites.py" = ["E501"]

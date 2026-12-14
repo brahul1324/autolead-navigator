@@ -1,0 +1,7 @@
+Command: python dbl.py (holdout 'double-send' case, --compat), run once.
+OUTCOME: SUBMISSION_UNCONFIRMED no_confirmation_evidence
+attempts: 1 transmitted: 1 http_response_received: True site_acknowledged: False
+confirmation: response_status 200, final_status 200, success_messages [], reference None
+SITE (observer) saw: GET /, GET /new, GET /new/i7, POST /send (one)
+SITE inquiries saved: 1 posts: 1
+NEIGHBOUR (unauthorized) saw: []

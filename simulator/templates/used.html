@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Used Vehicles</h2>
+  <ul>
+    {% for name in used %}<li>{{ name }} (used)</li>{% endfor %}
+  </ul>
+{% endblock %}

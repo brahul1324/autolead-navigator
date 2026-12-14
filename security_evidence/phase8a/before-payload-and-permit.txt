@@ -1,0 +1,43 @@
+
+== S-01a unknown hidden field with arbitrary value is sent
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send']
+ body fields: {'marketing_opt_in': ['yes']}
+
+== S-01b page copies the typed e-mail into a hidden field
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send']
+ body fields: {'copy': ['test.lead@example.com']}
+
+== S-01c duplicate field name is sent
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send']
+ body fields: {}
+
+== S-01d page rewrites destination to carry the e-mail in the query string
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send?who=test.lead%40example.com']
+ body fields: {}
+
+== S-01e page adds its own request header
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send']
+ body fields: {}
+ forwarded header x-extra: smuggled-value
+ all forwarded header names: ['accept', 'content-type', 'origin', 'referer', 'sec-ch-ua', 'sec-ch-ua-mobile', 'sec-ch-ua-platform', 'user-agent', 'x-extra']
+
+== control: normal native submit
+ outcome=CONFIRMED reason=new_success_message
+ posts: ['POST /send']
+ body fields: {}
+ native header names: {'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'content-type': 'application/x-www-form-urlencoded', 'origin': 'http://127.0.0.1:63032', 'referer': 'http://127.0.0.1:63032/car', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36', 'sec-ch-ua': '"HeadlessChrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"'}
+
+== BI-01a sendBeacon with matching content consumes the permit
+ outcome=SUBMISSION_UNCONFIRMED reason=no_confirmation_evidence
+ posts: ['POST /send']
+ body fields: {}
+
+== BI-01b request made BEFORE the form's submit event consumes the permit
+ outcome=SUBMISSION_UNCONFIRMED reason=no_confirmation_evidence
+ posts: ['POST /send']
+ body fields: {}

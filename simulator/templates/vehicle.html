@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ vehicle.name }} | {{ s.dealer }}{% endblock %}
+{% block content %}
+  <h2>{{ vehicle.name }}</h2>
+  <p>Condition: New. Price: {{ vehicle.price }}. Fictional vehicle.</p>
+
+  {% if s.form_mode == "modal" %}
+    <button type="button" onclick="document.getElementById('inquiry-dialog').showModal()">Check Availability</button>
+    <dialog id="inquiry-dialog" aria-label="Vehicle inquiry">
+      {% include "_form.html" %}
+      <button type="button" onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+  {% elif s.form_mode == "iframe" %}
+    <iframe title="Vehicle inquiry" width="500" height="600"
+            src="{{ url_for('inquiry_frame', scenario_id=s.id, vehicle_id=vehicle.id) }}"></iframe>
+  {% else %}
+    {% include "_form.html" %}
+  {% endif %}
+{% endblock %}

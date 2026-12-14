@@ -1,0 +1,7 @@
+Tool's own launcher, chromium 159.0.8154.6 headless
+   browser                          integrity=0x2000
+   renderer                         integrity=0x0000
+   GPU                              integrity=0x1000
+   network.mojom.NetworkService     integrity=0x2000
+   processes started with --no-sandbox: 0
+   sandbox_verified: True

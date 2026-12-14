@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-12-10T05:15:10Z",
+  "tool_commit": "48304d76e2315b12cd8d46eefab0539c6cb545ff",
+  "sha256": {
+    "expectations.json": "0717b4d9e66a07cd27c9a0eb509f5d904a83dac3b6ed6e63ca488d99cf7e5dd0",
+    "acceptance_sites.py": "7c3ed4ce7e413c585e46d3a26b31d5b05894159c84cc47eb5d30b6f88ab05a4b",
+    "safety_sites.py": "e6cab15e8654ad0c6a0a21fbf07de486b6c06e91517029f6ede74ec110d6122b",
+    "server.py": "3281e3ff614000194a6c7fbd36a67591aa7f5427a6a5fc1475346064d99b0af1"
+  }
+}

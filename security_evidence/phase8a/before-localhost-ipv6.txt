@@ -1,0 +1,3 @@
+('OTHER server on ::1', 'secret0')
+('OTHER server on ::1', 'secret1')
+('OTHER server on ::1', 'secret2')

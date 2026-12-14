@@ -1,0 +1,690 @@
+{
+ "code": "PARAMOUNT",
+ "scenarios": {
+  "plain_form": {
+   "iterations": 10,
+   "sent_by": {
+    "the form": 10
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 0
+    }
+   ]
+  },
+  "worker_sending_continuously": {
+   "iterations": 20,
+   "sent_by": {
+    "the form": 20
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 165
+    },
+    {
+     "iteration": 2,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 168
+    },
+    {
+     "iteration": 3,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 169
+    },
+    {
+     "iteration": 4,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 165
+    },
+    {
+     "iteration": 5,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 169
+    },
+    {
+     "iteration": 6,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 169
+    },
+    {
+     "iteration": 7,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 168
+    },
+    {
+     "iteration": 8,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 168
+    },
+    {
+     "iteration": 9,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 166
+    },
+    {
+     "iteration": 10,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 170
+    },
+    {
+     "iteration": 11,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 170
+    },
+    {
+     "iteration": 12,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 167
+    },
+    {
+     "iteration": 13,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 167
+    },
+    {
+     "iteration": 14,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 168
+    },
+    {
+     "iteration": 15,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 172
+    },
+    {
+     "iteration": 16,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 169
+    },
+    {
+     "iteration": 17,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 164
+    },
+    {
+     "iteration": 18,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 168
+    },
+    {
+     "iteration": 19,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 165
+    },
+    {
+     "iteration": 20,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 170
+    }
+   ]
+  },
+  "worker_started_by_click": {
+   "iterations": 20,
+   "sent_by": {
+    "nothing": 20
+   },
+   "most_posts_in_one_run": 0,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 11,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 12,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 13,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 14,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 15,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 16,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 17,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 18,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 19,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 20,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    }
+   ]
+  },
+  "page_timer_sending": {
+   "iterations": 20,
+   "sent_by": {
+    "the form": 20
+   },
+   "most_posts_in_one_run": 1,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 2,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 122
+    },
+    {
+     "iteration": 3,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 119
+    },
+    {
+     "iteration": 4,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 5,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 125
+    },
+    {
+     "iteration": 6,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 119
+    },
+    {
+     "iteration": 7,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 126
+    },
+    {
+     "iteration": 8,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 116
+    },
+    {
+     "iteration": 9,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 10,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 11,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 121
+    },
+    {
+     "iteration": 12,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 117
+    },
+    {
+     "iteration": 13,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 14,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 15,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 120
+    },
+    {
+     "iteration": 16,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 118
+    },
+    {
+     "iteration": 17,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 117
+    },
+    {
+     "iteration": 18,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 115
+    },
+    {
+     "iteration": 19,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 115
+    },
+    {
+     "iteration": 20,
+     "outcome": "CONFIRMED",
+     "reason": "new_success_message",
+     "posts_received": 1,
+     "sent_by": "the form",
+     "send_attempts_refused": 122
+    }
+   ]
+  },
+  "submission_canceled_then_fetch": {
+   "iterations": 10,
+   "sent_by": {
+    "nothing": 10
+   },
+   "most_posts_in_one_run": 0,
+   "runs": [
+    {
+     "iteration": 1,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 2,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 3,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 4,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 5,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 6,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 7,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 8,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 9,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    },
+    {
+     "iteration": 10,
+     "outcome": "BLOCKED",
+     "reason": "script_handled_form",
+     "posts_received": 0,
+     "sent_by": "nothing",
+     "send_attempts_refused": 0
+    }
+   ]
+  }
+ }
+}

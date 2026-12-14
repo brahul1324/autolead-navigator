@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "contact": {},
+  "sites": [
+    {
+      "host": "dealer.example.com",
+      "browse": false,
+      "fill": false,
+      "submit": false,
+      "form_hosts": [],
+      "approved_by": "Name of the person who approved this site",
+      "approved_on": "2026-12-12"
+    }
+  ]
+}
